@@ -1,0 +1,51 @@
+/* Декоративный фон остаётся за содержимым и не перехватывает нажатия. */
+body{isolation:isolate}
+main,footer{position:relative;z-index:1}
+.ambient{
+  position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none;
+  contain:strict;--ambient-opacity:.17;
+}
+.ambient-orb,.ambient-grid,.ambient-rings{position:absolute;pointer-events:none}
+.ambient-orb{border-radius:50%;will-change:transform}
+.ambient-orb-a{
+  width:min(76vw,850px);aspect-ratio:1;left:-19%;top:-30%;
+  background:radial-gradient(circle,rgb(var(--ambient-a,65 88 255) / var(--ambient-opacity)),transparent 68%);
+  transform:translate3d(var(--ambient-ax,0),var(--ambient-ay,0),0);
+}
+.ambient-orb-b{
+  width:min(65vw,720px);aspect-ratio:1;right:-20%;top:25%;
+  background:radial-gradient(circle,rgb(var(--ambient-b,147 76 255) / var(--ambient-opacity)),transparent 68%);
+  transform:translate3d(var(--ambient-bx,0),var(--ambient-by,0),0);
+}
+.ambient-orb-c{
+  width:min(62vw,680px);aspect-ratio:1;left:20%;bottom:-45%;
+  background:radial-gradient(circle,rgb(var(--ambient-c,255 176 32) / var(--ambient-opacity)),transparent 68%);
+  transform:translate3d(var(--ambient-cx,0),var(--ambient-cy,0),0);
+}
+.ambient-grid{
+  inset:-18%;opacity:.15;will-change:transform;
+  background-image:linear-gradient(var(--ln) 1px,transparent 1px),linear-gradient(90deg,var(--ln) 1px,transparent 1px);
+  background-size:64px 64px;
+  mask-image:radial-gradient(ellipse at center,#000 10%,transparent 76%);
+  transform:translate3d(0,var(--ambient-grid-y,0),0) rotate(var(--ambient-grid-r,0deg));
+}
+.ambient-rings{
+  width:min(48vw,520px);aspect-ratio:1;right:-8%;top:16%;
+  border:1px solid rgb(var(--ambient-b,147 76 255) / .22);border-radius:50%;
+  box-shadow:0 0 0 28px rgb(var(--ambient-b,147 76 255) / .045),0 0 0 58px rgb(var(--ambient-b,147 76 255) / .035);
+  transform:translate3d(var(--ambient-rx,0),var(--ambient-ry,0),0) rotate(var(--ambient-r,0deg)) scale(var(--ambient-scale,1));
+  will-change:transform;
+}
+:root[data-theme="dark"] .ambient{--ambient-opacity:.26}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .ambient{--ambient-opacity:.26}}
+@media(max-width:820px){
+  .ambient{--ambient-opacity:.14}
+  .ambient-orb-a{width:110vw;left:-45%;top:-20%}
+  .ambient-orb-b{width:100vw;right:-48%}
+  .ambient-orb-c{width:95vw;left:10%}
+  .ambient-grid{background-size:44px 44px}
+  .ambient-rings{width:68vw;right:-30%}
+}
+@media(prefers-reduced-motion:reduce){
+  .ambient-orb,.ambient-grid,.ambient-rings{will-change:auto}
+}

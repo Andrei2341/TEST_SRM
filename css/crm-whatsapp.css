@@ -1,0 +1,7 @@
+.wa-panel{display:grid;align-content:start;gap:14px}
+.wa-panel .panel-title{margin-bottom:0}
+.wa-open{width:100%}
+.wa-open[aria-disabled=true]{opacity:.5;cursor:not-allowed}
+@media(max-width:900px){.wa-layout{grid-template-columns:1fr}}
+
+.wa-manager[hidden]{display:none}

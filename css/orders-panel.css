@@ -1,0 +1,24 @@
+.orders-panel{
+ width:min(900px,94vw);max-width:94vw;max-height:90vh;overflow:auto;
+ padding:clamp(18px,4vw,34px);border:1px solid var(--ln);border-radius:24px;
+ background:var(--bg);color:var(--tx);box-shadow:0 24px 80px #0004;
+}
+.orders-panel::backdrop{background:#07121bb0;backdrop-filter:blur(4px)}
+.orders-head{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.orders-head h2{margin:0}
+.orders-kicker{font-size:.72rem;letter-spacing:.14em;font-weight:800;color:var(--ac)}
+.orders-notice{font-size:.9rem;margin:10px 0 18px}
+.orders-filters,.orders-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.orders-list{display:grid;gap:14px}
+.orders-card{padding:clamp(16px,3vw,24px)}
+.orders-card:hover{transform:none}
+.orders-card h3{margin:0}
+.orders-card .orders-meta{font-size:.9rem;color:var(--mu);margin:8px 0}
+.orders-card .orders-services{margin:10px 0}
+.orders-fields{margin-top:12px}
+.orders-card details{margin-top:14px;color:var(--mu);font-size:.9rem}
+.orders-card summary{cursor:pointer;font-weight:700}
+.orders-history{padding-left:20px;margin:8px 0}
+.orders-history li{margin:5px 0}
+.orders-panel-open{background:none;border:0;color:inherit;font:inherit;text-decoration:underline;cursor:pointer;padding:0}
+@media(max-width:600px){.orders-filters,.orders-fields{grid-template-columns:1fr;gap:4px}.orders-panel{border-radius:16px}}
