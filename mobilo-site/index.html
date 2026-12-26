@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11110f">
+  <meta name="description" content="Мобильная видеосъёмка для бизнеса: контент для социальных сетей, брендов и локальных компаний.">
+  <title>КАДР — мобильное видео для бизнеса</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="КАДР — на главную"><span class="brand-mark">К</span><span class="brand-copy"><strong data-brand>КАДР</strong><small>МОБИЛЬНОЕ ВИДЕО</small></span></a>
+    <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
+      <a href="#services">Услуги</a><a href="#work">Примеры</a><a href="#about">О нас</a><a href="#contacts">Контакты</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button theme-button" id="theme-toggle" type="button" aria-label="Переключить тему" title="Переключить тему"><span aria-hidden="true">◐</span></button>
+      <button class="text-button account-button" data-open="account" type="button"><span aria-hidden="true">♙</span><span class="account-label">Кабинет</span></button>
+      <button class="cart-button" data-open="cart" type="button"><span>Корзина</span><span class="cart-count" id="cart-count" aria-live="polite">0</span></button>
+      <button class="icon-button menu-toggle" id="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav"><span aria-hidden="true">☰</span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero section-shell" id="top">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="status-dot"></span><span>КОНТЕНТ, КОТОРЫЙ РАБОТАЕТ НА БИЗНЕС</span></div>
+        <h1>Покажем ваш бизнес<br>с <em>нужной стороны.</em></h1>
+        <p class="hero-lead">Снимаю живые вертикальные видео для брендов, компаний и локального бизнеса. Быстро, вдумчиво и с понятной задачей в каждом кадре.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#services">Выбрать формат <span aria-hidden="true">↗</span></a><button class="button button-quiet" data-open="checkout" type="button">Обсудить съёмку <span aria-hidden="true">→</span></button></div>
+        <div class="hero-footnote"><span class="avatar-stack" aria-hidden="true"><i>✳</i><i>◉</i><i>↗</i></span><span>Контент под вашу задачу,<br>а не просто красивые кадры</span></div>
+      </div>
+      <div class="hero-art reveal" aria-label="Декоративная композиция с примером мобильного видео" role="img">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="art-caption"><span class="caption-kicker">СЪЁМКА / 001</span><span>Истории<br>вашего бренда</span></div>
+        <div class="phone-frame"><div class="phone-notch"></div><div class="phone-scene"><div class="scene-sun"></div><div class="scene-window"></div><div class="scene-counter"></div><div class="scene-vase">✳</div><div class="scene-label">MADE<br>WITH CARE</div><div class="scene-play">▶</div><div class="scene-controls"><span>00:14</span><span>•••</span></div></div><div class="phone-reflection"></div></div>
+        <div class="art-sticker"><span>9:16</span><small>VERTICAL<br>STORYTELLING</small></div>
+        <div class="art-index"><span>01 — 03</span><span class="index-line"></span><span>БРЕНД / ПРОДУКТ</span></div>
+      </div>
+      <div class="hero-bottom"><span>СЪЁМКА · МОНТАЖ · КОНТЕНТ</span><span>ГОРОД И РЕГИОН · ВЫЕЗДЫ ДО КОСТАНАЯ</span><a href="#services" aria-label="Листать вниз">↓</a></div>
+    </section>
+
+    <section class="quick-strip" aria-label="Быстрые переходы"><a href="#services"><span>01</span> Тарифы <b>↗</b></a><a href="#work"><span>02</span> Кейсы <b>↗</b></a><a href="#about"><span>03</span> Подход <b>↗</b></a><a href="#contacts"><span>04</span> Связаться <b>↗</b></a></section>
+
+    <section class="section-shell services-section" id="services">
+      <div class="section-heading reveal"><div><p class="eyebrow">УСЛУГИ И ФОРМАТЫ</p><h2>Съёмка с ясным<br><em>планом действий.</em></h2></div><p class="section-intro">Выберите подходящий формат или соберите заказ из отдельных услуг. Стоимость и состав пакетов можно изменить в редакторе сайта.</p></div>
+      <div class="package-grid" id="package-grid" aria-live="polite"></div>
+      <div class="extras-panel reveal"><div><span class="eyebrow">ДОПОЛНИТЕЛЬНО</span><h3>Настроим под вашу задачу</h3></div><div class="extras-list" id="extras-list"></div></div>
+    </section>
+
+    <section class="work-section" id="work"><div class="section-shell">
+      <div class="section-heading reveal"><div><p class="eyebrow">ВМЕСТО ПОРТФОЛИО — СТРУКТУРА</p><h2>Примеры форматов<br><em>и будущих кейсов.</em></h2></div><div class="work-side"><p>Здесь появятся готовые проекты. Пока — места для ваших работ и сценариев съёмки. Замените карточки через редактор, когда портфолио будет готово.</p><a class="under-link" id="portfolio-link" href="#contacts">Ссылка на портфолио <span>↗</span></a></div></div>
+      <div class="filter-row" id="case-filters" aria-label="Фильтр примеров"></div>
+      <div class="case-grid" id="case-grid" aria-live="polite"></div>
+    </div></section>
+
+    <section class="about-section section-shell" id="about">
+      <div class="about-mark reveal"><span class="oversized-mark">К</span><span class="mark-caption">ЗА КАДРОМ<br>ТОЖЕ ЕСТЬ ИСТОРИЯ</span></div>
+      <div class="about-copy reveal"><p class="eyebrow">О НАС / КАПЛЯ БИОГРАФИИ</p><h2 id="about-title">Сначала разбираюсь<br>в деле. Потом включаю камеру.</h2><p id="about-text" class="about-body"></p><p id="bio-text" class="bio-copy"></p><div class="about-tags"><span>ВНИМАНИЕ К ДЕТАЛЯМ</span><span>ЖИВОЙ КОНТЕНТ</span><span>ПОНЯТНАЯ ЦЕЛЬ</span></div></div>
+    </section>
+
+    <section class="travel-band"><div class="section-shell travel-inner"><div><p class="eyebrow">ГЕОГРАФИЯ И ЛОГИСТИКА</p><h2>Ваш адрес —<br><em>точка на карте.</em></h2></div><div class="travel-copy"><p id="travel-text"></p><div class="travel-details"><div><span class="detail-icon">↗</span><span><strong>Радиус выезда</strong><small>Город и регион, максимум — Костанай</small></span></div><div><span class="detail-icon">◷</span><span><strong>График</strong><small id="schedule-text"></small></span></div></div><button class="button button-outline" data-open="checkout" type="button">Уточнить выезд <span>→</span></button></div></div></section>
+
+    <section class="reviews-section section-shell"><div class="section-heading reveal"><div><p class="eyebrow">СЛОВА КЛИЕНТОВ</p><h2>Работаем легко.<br><em>Результат — в дело.</em></h2></div><p class="section-intro">Отзывы-заглушки можно заменить на реальные цитаты в режиме редактирования.</p></div><div class="review-grid" id="review-grid"></div></section>
+
+    <section class="contact-section" id="contacts"><div class="section-shell contact-layout"><div class="contact-copy reveal"><p class="eyebrow">КОНТАКТЫ / СТАРТ ПРОЕКТА</p><h2>Давайте снимем<br><em>вашу историю.</em></h2><p>Расскажите, что продвигаете и где планируете использовать видео. Я предложу формат и помогу собрать понятный план съёмки.</p><div class="contact-links"><a id="phone-link" href="#contacts"><span>Телефон / WhatsApp</span><strong id="phone-text">Добавьте номер в редакторе ↗</strong></a><a id="email-link" href="#contacts"><span>Почта</span><strong id="email-text">Добавьте адрес в редакторе ↗</strong></a><div><span>Рабочее время</span><strong id="contact-schedule"></strong></div></div></div><form id="contact-form" class="contact-form reveal"><div class="form-top"><span>КРАТКО О ПРОЕКТЕ</span><span>01 / 02</span></div><label>Как к вам обращаться<input name="name" autocomplete="name" placeholder="Ваше имя" required></label><label>Телефон или мессенджер<input name="phone" autocomplete="tel" placeholder="+7 ___ ___ __ __" required></label><label>Что нужно снять?<textarea name="message" rows="3" placeholder="Пара слов о задаче"></textarea></label><button class="button button-primary" type="submit">Отправить запрос <span>↗</span></button><small>Демо-форма сохраняет запрос в этом браузере. Для реальных заявок подключите CRM или сервер.</small></form></div></section>
+  </main>
+
+  <footer class="site-footer section-shell"><a class="brand" href="#top"><span class="brand-mark">К</span><span class="brand-copy"><strong data-brand>КАДР</strong><small>МОБИЛЬНОЕ ВИДЕО</small></span></a><p>Создаём контент, который помогает<br>бизнесу быть ближе.</p><div class="footer-actions"><button class="footer-link" data-open="editor" type="button">Редактор сайта</button><span>© <span id="year"></span> · Сделано с вниманием</span></div></footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="modal-backdrop" id="modal-backdrop" hidden>
+    <section class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><button class="modal-close" id="modal-close" type="button" aria-label="Закрыть окно">×</button><div id="modal-content"></div></section>
+  </div>
+</body>
+</html>
